@@ -1,0 +1,29 @@
+import random
+
+# Generate a random list of 10 numbers between 1 and 100
+random_list = [random.randint(1, 100) for _ in range(10)]
+
+# Sort the list in ascending order
+random_list.sort()
+
+# Print the sorted list
+print(random_list)
+
+# Calculate the sum of the list
+total = sum(random_list)
+
+# Print the sum of the list
+print(f"Sum: {total}")
+
+# Find the maximum and minimum values in the list
+maximum = max(random_list)
+minimum = min(random_list)
+
+# Print the maximum and minimum values
+print(f"Max: {maximum}, Min: {minimum}")
+
+# Calculate the average of the list
+average = total / len(random_list)
+
+# Print the average of the list
+print(f"Average: {average}")
